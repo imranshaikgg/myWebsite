@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physiotherapy Services – Hafsa Home Physio Care</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Header (professional) */
+    .site-header{position:sticky;top:0;z-index:1000;background:#ffffff;border-bottom:1px solid #e6edf7;box-shadow:0 6px 14px rgba(16,100,197,.06)}
+    .header-wrap{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:44px;height:44px;border-radius:8px;object-fit:cover}
+    .brand .title{font-size:18px;font-weight:700;color:#0d2a49;margin:0}
+    .nav{display:flex;gap:18px}
+    .nav a{color:#0d2a49;text-decoration:none;font-weight:600}
+    .nav a:hover{color:#1064c5}
+    .cta{background:#1064c5;color:#fff;padding:10px 14px;border-radius:8px;font-weight:700;text-decoration:none}
+
+    /* Page header */
+    .page-header{background:#1064c5;color:#fff;padding:38px 16px;text-align:center}
+    .page-header h1{margin:0 0 8px 0;font-size:32px}
+    .page-header p{margin:0;opacity:.92}
+
+    /* Services grid */
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 8px 18px rgba(0,0,0,.06);border:1px solid #eef3fa}
+    .card h3{margin:0 0 8px 0;color:#0d2a49;font-size:18px}
+    .card p{margin:0;color:#4b5970;font-size:14px}
+
+    /* Footer */
+    footer{text-align:center;padding:18px;background:#f4f8ff;color:#0d2a49;margin-top:24px}
+
+    /* Responsive tweaks */
+    @media (max-width:768px){.brand .title{font-size:16px}.page-header h1{font-size:26px}}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-wrap">
+      <div class="brand">
+        <img src="https://via.placeholder.com/88x88.png?text=H" alt="Hafsa Physio Logo">
+        <p class="title">Hafsa Home Physio Care</p>
+      </div>
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html" aria-current="page">Services</a>
+      </nav>
+      <a class="cta" href="https://wa.me/918431249869">Book Home Visit</a>
+    </div>
+  </header>
+
+  <!-- Page Intro -->
+  <div class="page-header">
+    <h1>Physiotherapy Services Offered</h1>
+    <p>Comprehensive, evidence-based care delivered at your home</p>
+  </div>
+
+  <!-- Services Cards -->
+  <main class="container">
+    <section class="service-grid" aria-label="Services list">
+      <div class="card"><h3>General Wellness</h3><p>Holistic mobility, flexibility, and strength routines.</p></div>
+      <div class="card"><h3>Postural Correction</h3><p>Ergonomics, posture retraining, and muscle balance.</p></div>
+      <div class="card"><h3>Sports Physiotherapy</h3><p>Return-to-play, performance rehab, and injury prevention.</p></div>
+      <div class="card"><h3>Cardio & Respiratory Physio</h3><p>Breathing techniques, endurance, and chest physiotherapy.</p></div>
+      <div class="card"><h3>Orthopedic / Musculoskeletal</h3><p>Pain relief, joint mobilization, and strengthening.</p></div>
+      <div class="card"><h3>Neurological & Paediatric</h3><p>Neuro-rehab, motor learning, and child physiotherapy.</p></div>
+      <div class="card"><h3>CVA Stroke / Paralysis</h3><p>Functional training and neuroplasticity-focused rehab.</p></div>
+      <div class="card"><h3>Back / Neck Pain</h3><p>Cervical spondylitis, lumbar issues, posture care.</p></div>
+      <div class="card"><h3>Pregnancy & Elderly Care</h3><p>Prenatal/postnatal support and geriatric balance programs.</p></div>
+      <div class="card"><h3>Bell’s / Facial / Cerebral Palsy</h3><p>Facial neuromuscular rehab and functional therapies.</p></div>
+      <div class="card"><h3>TKR & THR Rehab</h3><p>Total Knee/Hip Replacement physiotherapy at home.</p></div>
+      <div class="card"><h3>Spinal Cord Injury</h3><p>Strength, mobility, and ADL-oriented training.</p></div>
+      <div class="card"><h3>Delayed Milestones</h3><p>Developmental progress with targeted paediatric exercises.</p></div>
+      <div class="card"><h3>Lung Capacity & Volumes</h3><p>Respiratory muscle training and spirometry routines.</p></div>
+      <div class="card"><h3>PA Shoulder / Parkinson’s</h3><p>Shoulder mobility work and Parkinson’s gait/balance drills.</p></div>
+      <div class="card"><h3>ACL Injury & Reconstruction</h3><p>Prehab/rehab protocols and strength progression.</p></div>
+      <div class="card"><h3>Tennis Elbow / Muscle Catch</h3><p>Soft tissue release and eccentric loading programs.</p></div>
+      <div class="card"><h3>Balance Issues & Posture</h3><p>Vestibular rehab and core stabilization.</p></div>
+      <div class="card"><h3>Hemiplegia / Paraplegia</h3><p>Functional independence and mobility training.</p></div>
+      <div class="card"><h3>Multiple Sclerosis</h3><p>Energy conservation and spasticity management.</p></div>
+      <div class="card"><h3>Osteoporosis Management</h3><p>Safe weight-bearing and fracture risk reduction.</p></div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section style="margin-top:24px;text-align:center">
+      <a class="cta" href="https://wa.me/918431249869" aria-label="Chat on WhatsApp">Chat on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Hafsa Home Physio Care · Vijayawada</p>
+  </footer>
+</body>
+</html>
